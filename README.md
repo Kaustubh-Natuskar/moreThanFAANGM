@@ -785,6 +785,7 @@ PLEASE DON'T CHANGE THE NUMBERING. KEEP EVERYTHING STARTING WITH 1.
 <li><a href="https://www.zomato.com/careers">Zomato</a> </li>
 <li><a href="https://www.zoomcar.com/careers">ZoomCar</a> </li>
 <li><a href="https://jobs.zs.com/all/jobs">ZS</a></li>
+<li><a href="https://rentalcargoa.com/contact">RentalCarGoa.com</a> </li>
 </ol>
 <p align="right">(<a href="#top">back to top</a>)</p>
 
